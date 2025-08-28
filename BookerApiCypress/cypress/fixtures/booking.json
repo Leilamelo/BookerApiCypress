@@ -1,0 +1,11 @@
+{
+    "firstname":"Fabio",
+    "lastname":"Rossi",
+    "totalprice": 550,
+    "depositpaid": true,
+    "bookingdates": {
+        "checkin":"2025-08-26",
+        "checkout":"2025-08-30"
+    },
+    "additionalneeds":"Wi-Fi"
+}
